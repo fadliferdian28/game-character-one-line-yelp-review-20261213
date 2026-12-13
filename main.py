@@ -4,6 +4,8 @@ import os
 
 # The sting is the return visit: eighty hours of camp silence, and the
 # first question is not how she has been, but what her quest drops.
+# Two stars rather than one, because the camp at least had a fire, and
+# she is saving the last star for the day he finally brings her along.
 REVIEW = (
     "★★☆☆☆ Recruited me for my tragic backstory, left me in camp for "
     "80 hours, then came back only to ask whether my loyalty quest "
